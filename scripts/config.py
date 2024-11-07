@@ -17,8 +17,7 @@ database_schema = "ODS.odsdev.ats_replication"
 selected_user_id = "your_user_id_here"
 
 # API key for authentication
-api_key = "REDACTED_API_KEY"
-
+api_key = "insert_your_token_here"
 # API request headers for get requests 
 headers_get = {
     "Content-Type": "application/json",
