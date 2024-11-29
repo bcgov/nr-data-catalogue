@@ -7,7 +7,7 @@ import time
 import logging
 from datetime import datetime
 
-env = 'dev'
+env = 'test'
 
 # API base URL TEST ENV
 base_url = f"https://nr-data-catalogue-{env}.apps.emerald.devops.gov.bc.ca/api/v1"
@@ -19,7 +19,7 @@ database_schema = f"ODS.ods{env}.ats_replication"
 selected_user_id = "your_user_id_here"
 
 # API key for authentication
-api_key = "your_api_key_here"
+api_key = "REDACTED_API_KEY"
 
 # API request headers for get requests 
 headers_get = {
