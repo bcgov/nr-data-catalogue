@@ -1,4 +1,10 @@
-﻿# nr-data-catalogue
+﻿[![Lifecycle:Retired](https://img.shields.io/badge/Lifecycle-Retired-d45500)](https://github.com/bcgov/repomountie/blob/master/doc/lifecycle-badges.md)
+
+> **Archived:** the NRM Data Catalogue on OpenShift is retired.
+> The [OpenMetadata tagging project](scripts/openmetadata-tagging-project/README.md)
+> is kept for possible reuse with another data catalogue.
+
+# nr-data-catalogue
 
 ## What is the NRM Data Catalogue?
 

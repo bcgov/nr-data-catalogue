@@ -1,3 +1,17 @@
+## Status: retired, kept for reuse
+
+Tags OpenMetadata assets with an application tag. A SQL script queries
+the ER Studio database for a list of assets, which is matched against
+OpenMetadata fully qualified names (FQNs). Matches are tagged, linking
+the asset to an application. Use `--dry-run` to test without changing
+OpenMetadata.
+
+### Reusing with another data catalogue
+- Reusable: the ER Studio query (check it against the current schema)
+- To replace: OpenMetadata connection, FQN lookup and tagging calls
+- To check: how the new catalogue names assets, as matching depends on it
+- To update: dependencies (not patched while archived)
+
 # OpenMetadata Tagging Project
 
 This script is used to tag assets in OpenMetadata with an app tag by using the fully qualified name (FQN) in OpenMetadata with a list returned from the SQL script which queries the ER Studio database. If a match is found a tag is applied to the asset to link it to an application. The script has a `--dry-run` option to test before making changes to OpenMetadata.
